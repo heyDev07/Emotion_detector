@@ -1,0 +1,19 @@
+Therapist: How have you been feeling this week?
+Patient: I've been feeling really anxious and overwhelmed
+Therapist: I can hear that this has been difficult for you. Can you tell me more?
+Patient: Work has been so stressful, and I'm not sleeping well
+Therapist: That sounds very challenging. How is that affecting your daily life?
+Patient: I'm irritable with my family, and I feel guilty about it
+Therapist: That's a common response to stress. Let's explore some coping strategies
+Patient: I'd really like that. I want to feel better
+Therapist: That's a great attitude. We can work on this together
+Patient: Thank you, that gives me hope
+Therapist: What specific situations at work are causing the most stress?
+Patient: My boss keeps changing deadlines without notice
+Therapist: That sounds very frustrating and unfair
+Patient: It is! I feel like I can't plan anything
+Therapist: That's a valid feeling. How do you typically respond when this happens?
+Patient: I usually get angry and then feel helpless
+Therapist: Those are natural reactions. Let's work on some healthier responses
+Patient: I'd appreciate that. I don't want to keep feeling this way
+Therapist: We'll find strategies that work for you. You're taking a great first step 

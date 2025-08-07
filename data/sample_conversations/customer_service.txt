@@ -1,0 +1,13 @@
+Customer: Hi, I'm having trouble with my order
+Agent: Hello! I'd be happy to help you with your order. Can you provide your order number?
+Customer: Yes, it's #12345. I'm really frustrated because it's been delayed
+Agent: I understand your frustration. Let me check the status of your order right away
+Customer: Thank you, I appreciate that
+Agent: I can see that your order was delayed due to weather conditions
+Customer: Oh, that makes sense. I was worried something was wrong
+Agent: Everything is fine! Your order should arrive tomorrow
+Customer: That's great news! Thank you so much for your help
+Agent: You're very welcome! Is there anything else I can assist you with?
+Customer: No, that's all I needed. You've been very helpful
+Agent: I'm glad I could help! Have a wonderful day
+Customer: You too! Thanks again 
